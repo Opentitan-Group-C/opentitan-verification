@@ -20,7 +20,7 @@ This repository tracks the Round 1 design verification work for three OpenTitan 
 
 | IP Block | Spec | VPlan | Tests | Coverage |
 | :--- | :---: | :---: | :---: | :---: |
-| **SRAM_CTRL** | ⬜ | ⬜ | ⬜ | ⬜ |
+| **SRAM_CTRL** | ✅ | ⬜ | ⬜ | ⬜ |
 | **ROM_CTRL** | ⬜ | ⬜ | ⬜ | ⬜ |
 | **HMAC** | ⬜ | ⬜ | ⬜ | ⬜ |
 
